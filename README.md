@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0037-sudoku-solver) |
 | [0219-contains-duplicate-ii](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0242-valid-anagram) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [3731-find-missing-elements](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/3731-find-missing-elements) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0016-3sum-closest) |
+| [0242-valid-anagram](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0242-valid-anagram) |
 | [1288-remove-covered-intervals](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1288-remove-covered-intervals) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shivam31904g/leetcode-problom-solution/tree/master/1844-replace-all-digits-with-characters) |
